@@ -11,7 +11,7 @@ export default {
     orientation: "default",
     icon: "./assets/images/icon.png",
     scheme: ["papillon", "izly", "skoapp-prod"],
-    platforms: ["ios", "android"],
+    platforms: ["ios", "android", "web"],
     userInterfaceStyle: "automatic",
     ios: {
       appleTeamId: "7RXNP6V83P",
@@ -175,6 +175,7 @@ export default {
     ],
     experiments: {
       typedRoutes: true,
+      baseUrl: "/Papillon-web",
     },
   },
 };
