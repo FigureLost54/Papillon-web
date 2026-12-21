@@ -31,7 +31,10 @@ jobs:
         run: npm install --legacy-peer-deps --no-audit --no-fund
 
       - name: Compiler la version Web
-        run: npx expo export --platform web --output-dir dist --base-url /Papillon-web/
+        run: npx expo export --platform web --output-dir dist
+
+      - name: Désactiver le traitement Jekyll
+        run: touch dist/.nojekyll
 
       - name: Préparer GitHub Pages
         uses: actions/configure-pages@v5
